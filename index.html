@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script defer src="app.js"></script>
+    <style>
+        *{
+            background-color: #111844;
+        }
+
+        #one, #two, #three{
+            border: 2px solid #EAE0CF; height: 70vh;  background-color: #4B5694;
+            overflow: scroll; scrollbar-width: none;
+        }
+    </style>
+
+</head>
+<body>
+    
+    <div style="width: 99vw; height: 10vh; display: flex; justify-content: center; gap: 5vw;">
+        <input id="ip" style="height: 5vh; width: 30vw; padding: 5px; border-radius: 10px; background-color: #EAE0CF;" type="text">
+        <button id="btn" style="border-radius: 10px; height: 7vh; background-color: #EAE0CF;">Add Task</button>
+    </div>
+
+    <div style="height: 70vh; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10vw; color: #EAE0CF;">
+        <div>
+        <h1>Pending</h1>
+        <div class="abc" id="one"></div>
+        </div>
+
+        <div>
+        <h1>In Process</h1>
+        <div class="abc" id="two"></div>
+        </div>
+
+        <div>
+        <h1>Completed</h1>
+        <div class="abc" id="three"></div>
+        </div>
+
+    </div>
+
+</body>
+</html>
